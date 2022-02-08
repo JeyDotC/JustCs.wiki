@@ -1,4 +1,4 @@
-* Home
+* [[Home]]
 * Creating Components
     * The structure of a component
     * Strongly typed components

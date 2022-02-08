@@ -4,7 +4,7 @@
     * Strongly typed components
     * The low dash (_) method (aka: element factory)
     * The built-in elements
-    * The Text element
+    * The Text element and implicit conversions
     * The Fragment element
     * Element Attributes
 * The Attrs record

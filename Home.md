@@ -1,6 +1,6 @@
 Welcome to JustCs, this is a library to render HTML using just C#. It is thought as an alternative to templating engines like razor.
 
-### But, why?
+## But, why?
 
 The idea with this library is to provide an alternative for developers to dynamically render HTML on the server in a way that is relatively easy to learn and master, and, hopefully, easy to read too.
 

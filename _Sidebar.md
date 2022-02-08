@@ -1,12 +1,18 @@
 * **[[Home]]**
 * Design principles
 * Creating Components
-    * The structure of a component
+    * [[The structure of a component]]
     * Strongly typed components
     * The low dash (_) method (aka: element factory)
+        * `_<ElementType>()`: Empty element
+        * `_<ElementType>(props)`: Element with attributes
+        * `_<ElementType>(props, ...chidren)`: Element with attributes and children
+        * `_<ElementType>(...chidren)`: Elements without attributes but with children
+        * `_(...chidren)`: The Fragment element (aka: spread operator)
+        * Provide children as `IEnumerable` instead of params.
+        * Conditional rendering with (boolean, Element) tuples.
     * The built-in elements
     * The Text element and implicit conversions
-    * The Fragment element
     * Element Attributes
 * The Attrs record
     * Data-* attributes

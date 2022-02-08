@@ -1,4 +1,5 @@
-* [[Home]]
+* **[[Home]]**
+* Design principles
 * Creating Components
     * The structure of a component
     * Strongly typed components

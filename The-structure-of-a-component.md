@@ -152,7 +152,7 @@ namespace MyApp {
         protected override Element Render(IElementAttributes props) => 
             _<H1>( 
                 new Attrs { Id = "h1-id", Class = "h1-class" },
-                "Hello ", (props as SomeAttributes)?.Name
+                $"Hello ", (props as SomeAttributes)?.Name
             );
     }
 }

@@ -4,8 +4,8 @@
 * [[The structure of a component]]
     * [[Sending Attributes|The-structure-of-a-component#Sending-Attributes]]
     * [[Attributes for Elements|The-structure-of-a-component#Attributes-for-Elements]]
-* Strongly typed components
-* Composing components
+* [[Strongly typed components]]
+* [[Composing components]]
 * The Children property
 * The low dash (_) method (aka: element factory) 
     * `_<ElementType>()`: Empty element
@@ -23,7 +23,7 @@
 * Aria-* attributes
 * Extending Attrs with the low dash (_) property
 ### Attribute helpers
-    * Classes
-    * Styles
+* Classes
+* Styles
 ### Unit testing your components
     

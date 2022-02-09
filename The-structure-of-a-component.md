@@ -131,7 +131,7 @@ The result of the above will be this:
 <h1>Hello Craig</h1>
 ```
 
-### Attributes for Elements
+## Attributes for Elements
 
 Elements can receive attributes too with the same rules as components. Don't worry about having to create a new class/struct/record for that, there's a record to cover that need: `Attrs`.
 
@@ -171,10 +171,3 @@ In this case we're using the `Element _<TElement>(IElementAttributes? attributes
 > **Pro tip 1:** The standard HTML elements (discussed with more detail at [[The built-in elements]]) don't have any constraint on the attributes you send, so, you can send any object implementing `IElementAttributes` and all of its properties will be rendered as HTML attributes. The rules on how those properties get rendered are discussed in the [[Element Attributes]] page.
 
 > **Pro tip 2:** The `Attrs` is more like a helper to provide autocomplete for all commonly known HTML attributes. It has some goodies that are discussed in the [[The Attrs record]] page.
-
-## Strongly typed components
-
-
-## Composing components
-
-## The Children property

@@ -2,8 +2,11 @@
 * Design principles
 * Creating Components
     * [[The structure of a component]]
-    * Strongly typed components
-    * The low dash (_) method (aka: element factory)
+        * [[Sending Attributes|The-structure-of-a-component#Sending-Attributes]]
+        * Strongly typed components
+        * Composing components
+        * The Children property
+    * The low dash (_) method (aka: element factory) 
         * `_<ElementType>()`: Empty element
         * `_<ElementType>(props)`: Element with attributes
         * `_<ElementType>(props, ...chidren)`: Element with attributes and children

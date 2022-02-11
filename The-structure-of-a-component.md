@@ -40,7 +40,7 @@ As you may have noticed, in order to return an element instance, we haven't inst
 
 For now, all you need to know is that, the (\_) method allows to instantiate Elements (including ComponentElements) by just telling it the element type, the attributes (if any) and the children (if any).
 
-For our example we used this override of the method: `Element _<TElement>(params Element[] children)`.
+For our example we used this override of the method: [[`Element _<TElement>(params Element[] children)`|Lodash-Elements-without-attributes-but-with-children]].
 
 So, this:
 
@@ -166,7 +166,7 @@ The above example will produce this output:
 <h1 id="h1-id" class="h1-class" >Hello Craig</h1>
 ```
 
-In this case we're using the `Element _<TElement>(IElementAttributes? attributes, params Element[] children)` override of the (\_) method.
+In this case we're using the [[`Element _<TElement>(IElementAttributes? attributes, params Element[] children)`|Lodash-Element-with-attributes-and-children]] override of the (\_) method.
 
 > **Pro tip 1:** The standard HTML elements (discussed with more detail at [[The built-in elements]]) don't have any constraint on the attributes you send, so, you can send any object implementing `IElementAttributes` and all of its properties will be rendered as HTML attributes. The rules on how those properties get rendered are discussed in the [[Element Attributes]] page.
 

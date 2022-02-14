@@ -7,7 +7,7 @@
 * [[Strongly typed components]]
 * [[Composing components]]
     * [[The Children property|Composing-components#The-Children-property]]
-* The low dash (_) method (aka: element factory) 
+* [[The low dash (\_) method (aka: element factory)|Lodash]] 
     * `_<ElementType>()`: [[Empty element|Lodash-Empty-element]]
     * `_<ElementType>(props)`: [[Element with attributes|Lodash-Element-with-attributes]]
     * `_<ElementType>(props, ...chidren)`: [[Element with attributes and children|Lodash-Element-with-attributes-and-children]]

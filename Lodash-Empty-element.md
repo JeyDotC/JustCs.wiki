@@ -1,9 +1,13 @@
+Signature:
+
 ```csharp
 Element _<TElement>()
   where TElement : Element, new()
 ```
 
-This is the simplest of overrides, allows you to create an element/component without providing any attributes or children.
+This is the simplest of overrides, it allows you to create an element/component without providing any attributes or children.
+
+Examples: 
 
 ```csharp
 _<Div>(); // <div></div>

@@ -7,11 +7,11 @@ Element _<TElement>(IElementAttributes props, params Element[] children)
   where TElement : Element, new()
 ```
 
-All other overrides are versions to deal with special cases such as creating elements without attributes, or without children, or providing the children in an IEnumerable, etc.
+All other [[overrides|Lodash#_Overrides]] are versions to deal with special cases such as creating elements without attributes, or without children, or providing the children in an IEnumerable, etc.
 
 Nothing keeps you from just instantiating elements, but the (\_) method makes the code shorter and HTML-ish. It is basically a matter of taste to choose one way or the other. 
 
-**Pro tip:** No matter what way you choose, avoid mixing them! Not because any error could arise, mixing is totally possible, but because inconsistency makes code harder to read, **be consistent with the mechanism you choose**.
+> **Pro tip:** No matter what way you choose, avoid mixing them! Not because any error could arise, mixing is totally possible, but because inconsistency makes code harder to read, **be consistent with the mechanism you choose**.
 
 Let's, for example, re-implement the Card example from the [[previous section|Composing-components]] with instantiation:
 
@@ -96,7 +96,7 @@ public sealed class Card : ComponentElement<CardProps> {
 
 There are some overrides to cover certain scenarios, here's a list of them:
 
-### `_<ElementType>()`: Empty element
+## (\_) Overrides
 
 * `_<ElementType>()`: [[Empty element|Lodash-Empty-element]]: Creates an empty element/component, without attributes or children.
 * `_<ElementType>(props)`: [[Element with attributes|Lodash-Element-with-attributes]]: Creates an element/component with attributes, but without children.

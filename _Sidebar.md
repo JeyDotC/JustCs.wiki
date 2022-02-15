@@ -12,11 +12,11 @@
 * [[The Children property|Composing-components#The-Children-property]]
 
 ### [[The low dash (\_) method (aka: element factory)|Lodash]]
-* `_<ElementType>()`: [[Empty element|Lodash-Empty-element]]
-* `_<ElementType>(props)`: [[Element with attributes|Lodash-Element-with-attributes]]
-* `_<ElementType>(props, ...chidren)`: [[Element with attributes and children|Lodash-Element-with-attributes-and-children]]
-* `_<ElementType>(...chidren)`: [[Elements without attributes but with children|Lodash-Elements-without-attributes-but-with-children]]
-* `_(...chidren)`: [[The Fragment element (aka: spread operator)|Lodash-The-Fragment-element]]
+* [[Empty element|Lodash-Empty-element]]: `_<ElementType>()`
+* [[Element with attributes|Lodash-Element-with-attributes]]: `_<ElementType>(props)`
+* [[Element with attributes and children|Lodash-Element-with-attributes-and-children]]: `_<ElementType>(props, ...chidren)`
+* [[Elements without attributes but with children|Lodash-Elements-without-attributes-but-with-children]]: `_<ElementType>(...chidren)`
+* [[The Fragment element (aka: spread operator)|Lodash-The-Fragment-element]]: `_(...chidren)`
 
 ### [[Conditional rendering with (boolean, Element) tuples.|Lodash-Conditional-rendering-with-tuples]]
 

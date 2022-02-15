@@ -18,9 +18,10 @@
 * [[Elements without attributes but with children|Lodash-Elements-without-attributes-but-with-children]]: `_<ElementType>(...chidren)`
 * [[The Fragment element (aka: spread operator)|Lodash-The-Fragment-element]]: `_(...chidren)`
 
-### [[Conditional rendering with (boolean, Element) tuples.|Lodash-Conditional-rendering-with-tuples]]
+### [[Conditional rendering with (boolean, Element) tuples.|Conditional-rendering-with-tuples]]
 
 ### [[The built-in elements]]
+* [[Creating Custom Elements]]
 
 ### [[The Text element and implicit conversions]]
 

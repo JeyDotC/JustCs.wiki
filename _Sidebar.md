@@ -20,13 +20,17 @@
 
 ### [[Conditional rendering with (boolean, Element) tuples.|Conditional-rendering-with-tuples]]
 
+## Elements
+
 ### [[The built-in elements]]
-* [[Creating Custom Elements]]
+
+### [[Creating Custom Elements]]
 
 ### [[The Text element and implicit conversions]]
 
 ### [[Element Attributes]]
 ## The Attrs record
+
 ### [[Data-\* attributes]]
 
 ### [[Aria-\* attributes]]

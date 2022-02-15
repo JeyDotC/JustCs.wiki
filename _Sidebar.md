@@ -1,4 +1,4 @@
-**[[Home]]**
+### [[Home]]
 
 **[[Design principles]]**
 ## Creating Components

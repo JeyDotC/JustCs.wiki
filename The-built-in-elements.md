@@ -49,126 +49,126 @@ Below there's a list of all elements supported by JustCs indicating if they acce
 
 | Class | Element | Accept Children |
 |-------|---------|----------------:|
-| `A` | `<a></a>` | :heavy_check_mark: |
-| `Abbr` | `<abbr></abbr>` | :heavy_check_mark: |
-| `Acronym` | `<acronym></acronym>` | :heavy_check_mark: |
-| `Address` | `<address></address>` | :heavy_check_mark: |
-| `Applet` | `<applet></applet>` | :heavy_check_mark: |
-| `Area` | `<area></area>` | :heavy_check_mark: |
-| `Article` | `<article></article>` | :heavy_check_mark: |
-| `Aside` | `<aside></aside>` | :heavy_check_mark: |
-| `Audio` | `<audio></audio>` | :heavy_check_mark: |
-| `B` | `<b></b>` | :heavy_check_mark: |
-| `Base` | `<base></base>` | :heavy_check_mark: |
-| `Basefont` | `<basefont></basefont>` | :heavy_check_mark: |
-| `Bb` | `<bb></bb>` | :heavy_check_mark: |
-| `Bdo` | `<bdo></bdo>` | :heavy_check_mark: |
-| `Big` | `<big></big>` | :heavy_check_mark: |
-| `Blockquote` | `<blockquote></blockquote>` | :heavy_check_mark: |
-| `Body` | `<body></body>` | :heavy_check_mark: |
-| `Br` | `<br />` | :x: |
-| `Button` | `<button></button>` | :heavy_check_mark: |
-| `Canvas` | `<canvas></canvas>` | :heavy_check_mark: |
-| `Caption` | `<caption></caption>` | :heavy_check_mark: |
-| `Center` | `<center></center>` | :heavy_check_mark: |
-| `Cite` | `<cite></cite>` | :heavy_check_mark: |
-| `Code` | `<code></code>` | :heavy_check_mark: |
-| `Col` | `<col></col>` | :heavy_check_mark: |
-| `Colgroup` | `<colgroup></colgroup>` | :heavy_check_mark: |
-| `Command` | `<command></command>` | :heavy_check_mark: |
-| `Datagrid` | `<datagrid></datagrid>` | :heavy_check_mark: |
-| `Datalist` | `<datalist></datalist>` | :heavy_check_mark: |
-| `Dd` | `<dd></dd>` | :heavy_check_mark: |
-| `Del` | `<del></del>` | :heavy_check_mark: |
-| `Details` | `<details></details>` | :heavy_check_mark: |
-| `Dfn` | `<dfn></dfn>` | :heavy_check_mark: |
-| `Dialog` | `<dialog></dialog>` | :heavy_check_mark: |
-| `Dir` | `<dir></dir>` | :heavy_check_mark: |
-| `Div` | `<div></div>` | :heavy_check_mark: |
-| `Dl` | `<dl></dl>` | :heavy_check_mark: |
-| `Dt` | `<dt></dt>` | :heavy_check_mark: |
-| `Em` | `<em></em>` | :heavy_check_mark: |
-| `Embed` | `<embed></embed>` | :heavy_check_mark: |
-| `Eventsource` | `<eventsource></eventsource>` | :heavy_check_mark: |
-| `Fieldset` | `<fieldset></fieldset>` | :heavy_check_mark: |
-| `Figcaption` | `<figcaption></figcaption>` | :heavy_check_mark: |
-| `Figure` | `<figure></figure>` | :heavy_check_mark: |
-| `Font` | `<font></font>` | :heavy_check_mark: |
-| `Footer` | `<footer></footer>` | :heavy_check_mark: |
-| `Form` | `<form></form>` | :heavy_check_mark: |
-| `Frame` | `<frame></frame>` | :heavy_check_mark: |
-| `Frameset` | `<frameset></frameset>` | :heavy_check_mark: |
-| `H1` | `<h1></h1>` | :heavy_check_mark: |
-| `H2` | `<h2></h2>` | :heavy_check_mark: |
-| `H3` | `<h3></h3>` | :heavy_check_mark: |
-| `H4` | `<h4></h4>` | :heavy_check_mark: |
-| `H5` | `<h5></h5>` | :heavy_check_mark: |
-| `H6` | `<h6></h6>` | :heavy_check_mark: |
-| `Head` | `<head></head>` | :heavy_check_mark: |
-| `Header` | `<header></header>` | :heavy_check_mark: |
-| `Hgroup` | `<hgroup></hgroup>` | :heavy_check_mark: |
-| `Hr` | `<hr />` | :x: |
-| `Html` | `<html></html>` | :heavy_check_mark: |
-| `I` | `<i></i>` | :heavy_check_mark: |
-| `Iframe` | `<iframe></iframe>` | :heavy_check_mark: |
-| `Img` | `<img />` | :x: |
-| `Input` | `<input />` | :x: |
-| `Ins` | `<ins></ins>` | :heavy_check_mark: |
-| `Isindex` | `<isindex></isindex>` | :heavy_check_mark: |
-| `Kbd` | `<kbd></kbd>` | :heavy_check_mark: |
-| `Keygen` | `<keygen></keygen>` | :heavy_check_mark: |
-| `Label` | `<label></label>` | :heavy_check_mark: |
-| `Legend` | `<legend></legend>` | :heavy_check_mark: |
-| `Li` | `<li></li>` | :heavy_check_mark: |
-| `Link` | `<link />` | :x: |
-| `Map` | `<map></map>` | :heavy_check_mark: |
-| `Mark` | `<mark></mark>` | :heavy_check_mark: |
-| `Menu` | `<menu></menu>` | :heavy_check_mark: |
-| `Meta` | `<meta />` | :x: |
-| `Meter` | `<meter></meter>` | :heavy_check_mark: |
-| `Nav` | `<nav></nav>` | :heavy_check_mark: |
-| `Noframes` | `<noframes></noframes>` | :heavy_check_mark: |
-| `Noscript` | `<noscript></noscript>` | :heavy_check_mark: |
-| `Object` | `<object></object>` | :heavy_check_mark: |
-| `Ol` | `<ol></ol>` | :heavy_check_mark: |
-| `Optgroup` | `<optgroup></optgroup>` | :heavy_check_mark: |
-| `Option` | `<option></option>` | :heavy_check_mark: |
-| `Output` | `<output></output>` | :heavy_check_mark: |
-| `P` | `<p></p>` | :heavy_check_mark: |
-| `Param` | `<param></param>` | :heavy_check_mark: |
-| `Pre` | `<pre></pre>` | :heavy_check_mark: |
-| `Progress` | `<progress></progress>` | :heavy_check_mark: |
-| `Q` | `<q></q>` | :heavy_check_mark: |
-| `Rp` | `<rp></rp>` | :heavy_check_mark: |
-| `Rt` | `<rt></rt>` | :heavy_check_mark: |
-| `Ruby` | `<ruby></ruby>` | :heavy_check_mark: |
-| `S` | `<s></s>` | :heavy_check_mark: |
-| `Samp` | `<samp></samp>` | :heavy_check_mark: |
-| `Script` | `<script></script>` | :heavy_check_mark: |
-| `Section` | `<section></section>` | :heavy_check_mark: |
-| `Select` | `<select></select>` | :heavy_check_mark: |
-| `Small` | `<small></small>` | :heavy_check_mark: |
-| `Source` | `<source></source>` | :heavy_check_mark: |
-| `Span` | `<span></span>` | :heavy_check_mark: |
-| `Strike` | `<strike></strike>` | :heavy_check_mark: |
-| `Strong` | `<strong></strong>` | :heavy_check_mark: |
-| `Style` | `<style></style>` | :heavy_check_mark: |
-| `Sub` | `<sub></sub>` | :heavy_check_mark: |
-| `Sup` | `<sup></sup>` | :heavy_check_mark: |
-| `Table` | `<table></table>` | :heavy_check_mark: |
-| `Tbody` | `<tbody></tbody>` | :heavy_check_mark: |
-| `Td` | `<td></td>` | :heavy_check_mark: |
-| `Textarea` | `<textarea></textarea>` | :heavy_check_mark: |
-| `Tfoot` | `<tfoot></tfoot>` | :heavy_check_mark: |
-| `Th` | `<th></th>` | :heavy_check_mark: |
-| `Thead` | `<thead></thead>` | :heavy_check_mark: |
-| `Time` | `<time></time>` | :heavy_check_mark: |
-| `Title` | `<title></title>` | :heavy_check_mark: |
-| `Tr` | `<tr></tr>` | :heavy_check_mark: |
-| `Track` | `<track></track>` | :heavy_check_mark: |
-| `Tt` | `<tt></tt>` | :heavy_check_mark: |
-| `U` | `<u></u>` | :heavy_check_mark: |
-| `Ul` | `<ul></ul>` | :heavy_check_mark: |
-| `Variable` | `<variable></variable>` | :heavy_check_mark: |
-| `Video` | `<video></video>` | :heavy_check_mark: |
-| `Wbr` | `<wbr></wbr>` | :heavy_check_mark: |
+| `A` | `<a></a>` | Yes :heavy_check_mark: |
+| `Abbr` | `<abbr></abbr>` | Yes :heavy_check_mark: |
+| `Acronym` | `<acronym></acronym>` | Yes :heavy_check_mark: |
+| `Address` | `<address></address>` | Yes :heavy_check_mark: |
+| `Applet` | `<applet></applet>` | Yes :heavy_check_mark: |
+| `Area` | `<area></area>` | Yes :heavy_check_mark: |
+| `Article` | `<article></article>` | Yes :heavy_check_mark: |
+| `Aside` | `<aside></aside>` | Yes :heavy_check_mark: |
+| `Audio` | `<audio></audio>` | Yes :heavy_check_mark: |
+| `B` | `<b></b>` | Yes :heavy_check_mark: |
+| `Base` | `<base></base>` | Yes :heavy_check_mark: |
+| `Basefont` | `<basefont></basefont>` | Yes :heavy_check_mark: |
+| `Bb` | `<bb></bb>` | Yes :heavy_check_mark: |
+| `Bdo` | `<bdo></bdo>` | Yes :heavy_check_mark: |
+| `Big` | `<big></big>` | Yes :heavy_check_mark: |
+| `Blockquote` | `<blockquote></blockquote>` | Yes :heavy_check_mark: |
+| `Body` | `<body></body>` | Yes :heavy_check_mark: |
+| `Br` | `<br />` | No :x: |
+| `Button` | `<button></button>` | Yes :heavy_check_mark: |
+| `Canvas` | `<canvas></canvas>` | Yes :heavy_check_mark: |
+| `Caption` | `<caption></caption>` | Yes :heavy_check_mark: |
+| `Center` | `<center></center>` | Yes :heavy_check_mark: |
+| `Cite` | `<cite></cite>` | Yes :heavy_check_mark: |
+| `Code` | `<code></code>` | Yes :heavy_check_mark: |
+| `Col` | `<col></col>` | Yes :heavy_check_mark: |
+| `Colgroup` | `<colgroup></colgroup>` | Yes :heavy_check_mark: |
+| `Command` | `<command></command>` | Yes :heavy_check_mark: |
+| `Datagrid` | `<datagrid></datagrid>` | Yes :heavy_check_mark: |
+| `Datalist` | `<datalist></datalist>` | Yes :heavy_check_mark: |
+| `Dd` | `<dd></dd>` | Yes :heavy_check_mark: |
+| `Del` | `<del></del>` | Yes :heavy_check_mark: |
+| `Details` | `<details></details>` | Yes :heavy_check_mark: |
+| `Dfn` | `<dfn></dfn>` | Yes :heavy_check_mark: |
+| `Dialog` | `<dialog></dialog>` | Yes :heavy_check_mark: |
+| `Dir` | `<dir></dir>` | Yes :heavy_check_mark: |
+| `Div` | `<div></div>` | Yes :heavy_check_mark: |
+| `Dl` | `<dl></dl>` | Yes :heavy_check_mark: |
+| `Dt` | `<dt></dt>` | Yes :heavy_check_mark: |
+| `Em` | `<em></em>` | Yes :heavy_check_mark: |
+| `Embed` | `<embed></embed>` | Yes :heavy_check_mark: |
+| `Eventsource` | `<eventsource></eventsource>` | Yes :heavy_check_mark: |
+| `Fieldset` | `<fieldset></fieldset>` | Yes :heavy_check_mark: |
+| `Figcaption` | `<figcaption></figcaption>` | Yes :heavy_check_mark: |
+| `Figure` | `<figure></figure>` | Yes :heavy_check_mark: |
+| `Font` | `<font></font>` | Yes :heavy_check_mark: |
+| `Footer` | `<footer></footer>` | Yes :heavy_check_mark: |
+| `Form` | `<form></form>` | Yes :heavy_check_mark: |
+| `Frame` | `<frame></frame>` | Yes :heavy_check_mark: |
+| `Frameset` | `<frameset></frameset>` | Yes :heavy_check_mark: |
+| `H1` | `<h1></h1>` | Yes :heavy_check_mark: |
+| `H2` | `<h2></h2>` | Yes :heavy_check_mark: |
+| `H3` | `<h3></h3>` | Yes :heavy_check_mark: |
+| `H4` | `<h4></h4>` | Yes :heavy_check_mark: |
+| `H5` | `<h5></h5>` | Yes :heavy_check_mark: |
+| `H6` | `<h6></h6>` | Yes :heavy_check_mark: |
+| `Head` | `<head></head>` | Yes :heavy_check_mark: |
+| `Header` | `<header></header>` | Yes :heavy_check_mark: |
+| `Hgroup` | `<hgroup></hgroup>` | Yes :heavy_check_mark: |
+| `Hr` | `<hr />` | No :x: |
+| `Html` | `<html></html>` | Yes :heavy_check_mark: |
+| `I` | `<i></i>` | Yes :heavy_check_mark: |
+| `Iframe` | `<iframe></iframe>` | Yes :heavy_check_mark: |
+| `Img` | `<img />` | No :x: |
+| `Input` | `<input />` | No :x: |
+| `Ins` | `<ins></ins>` | Yes :heavy_check_mark: |
+| `Isindex` | `<isindex></isindex>` | Yes :heavy_check_mark: |
+| `Kbd` | `<kbd></kbd>` | Yes :heavy_check_mark: |
+| `Keygen` | `<keygen></keygen>` | Yes :heavy_check_mark: |
+| `Label` | `<label></label>` | Yes :heavy_check_mark: |
+| `Legend` | `<legend></legend>` | Yes :heavy_check_mark: |
+| `Li` | `<li></li>` | Yes :heavy_check_mark: |
+| `Link` | `<link />` | No :x: |
+| `Map` | `<map></map>` | Yes :heavy_check_mark: |
+| `Mark` | `<mark></mark>` | Yes :heavy_check_mark: |
+| `Menu` | `<menu></menu>` | Yes :heavy_check_mark: |
+| `Meta` | `<meta />` | No :x: |
+| `Meter` | `<meter></meter>` | Yes :heavy_check_mark: |
+| `Nav` | `<nav></nav>` | Yes :heavy_check_mark: |
+| `Noframes` | `<noframes></noframes>` | Yes :heavy_check_mark: |
+| `Noscript` | `<noscript></noscript>` | Yes :heavy_check_mark: |
+| `Object` | `<object></object>` | Yes :heavy_check_mark: |
+| `Ol` | `<ol></ol>` | Yes :heavy_check_mark: |
+| `Optgroup` | `<optgroup></optgroup>` | Yes :heavy_check_mark: |
+| `Option` | `<option></option>` | Yes :heavy_check_mark: |
+| `Output` | `<output></output>` | Yes :heavy_check_mark: |
+| `P` | `<p></p>` | Yes :heavy_check_mark: |
+| `Param` | `<param></param>` | Yes :heavy_check_mark: |
+| `Pre` | `<pre></pre>` | Yes :heavy_check_mark: |
+| `Progress` | `<progress></progress>` | Yes :heavy_check_mark: |
+| `Q` | `<q></q>` | Yes :heavy_check_mark: |
+| `Rp` | `<rp></rp>` | Yes :heavy_check_mark: |
+| `Rt` | `<rt></rt>` | Yes :heavy_check_mark: |
+| `Ruby` | `<ruby></ruby>` | Yes :heavy_check_mark: |
+| `S` | `<s></s>` | Yes :heavy_check_mark: |
+| `Samp` | `<samp></samp>` | Yes :heavy_check_mark: |
+| `Script` | `<script></script>` | Yes :heavy_check_mark: |
+| `Section` | `<section></section>` | Yes :heavy_check_mark: |
+| `Select` | `<select></select>` | Yes :heavy_check_mark: |
+| `Small` | `<small></small>` | Yes :heavy_check_mark: |
+| `Source` | `<source></source>` | Yes :heavy_check_mark: |
+| `Span` | `<span></span>` | Yes :heavy_check_mark: |
+| `Strike` | `<strike></strike>` | Yes :heavy_check_mark: |
+| `Strong` | `<strong></strong>` | Yes :heavy_check_mark: |
+| `Style` | `<style></style>` | Yes :heavy_check_mark: |
+| `Sub` | `<sub></sub>` | Yes :heavy_check_mark: |
+| `Sup` | `<sup></sup>` | Yes :heavy_check_mark: |
+| `Table` | `<table></table>` | Yes :heavy_check_mark: |
+| `Tbody` | `<tbody></tbody>` | Yes :heavy_check_mark: |
+| `Td` | `<td></td>` | Yes :heavy_check_mark: |
+| `Textarea` | `<textarea></textarea>` | Yes :heavy_check_mark: |
+| `Tfoot` | `<tfoot></tfoot>` | Yes :heavy_check_mark: |
+| `Th` | `<th></th>` | Yes :heavy_check_mark: |
+| `Thead` | `<thead></thead>` | Yes :heavy_check_mark: |
+| `Time` | `<time></time>` | Yes :heavy_check_mark: |
+| `Title` | `<title></title>` | Yes :heavy_check_mark: |
+| `Tr` | `<tr></tr>` | Yes :heavy_check_mark: |
+| `Track` | `<track></track>` | Yes :heavy_check_mark: |
+| `Tt` | `<tt></tt>` | Yes :heavy_check_mark: |
+| `U` | `<u></u>` | Yes :heavy_check_mark: |
+| `Ul` | `<ul></ul>` | Yes :heavy_check_mark: |
+| `Variable` | `<variable></variable>` | Yes :heavy_check_mark: |
+| `Video` | `<video></video>` | Yes :heavy_check_mark: |
+| `Wbr` | `<wbr></wbr>` | Yes :heavy_check_mark: |

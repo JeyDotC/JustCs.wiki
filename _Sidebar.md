@@ -23,6 +23,7 @@
 ## Elements
 
 ### [[The built-in elements]]
+* [[The list of all elements|The-built-in-elements#The-list-of-all-elements]]
 
 ### [[Creating Custom Elements]]
 

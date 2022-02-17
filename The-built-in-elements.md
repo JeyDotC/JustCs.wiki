@@ -31,7 +31,7 @@ The attributes object can be a **class**, **struct** or **record**, there are no
 
 The render system won't validate anything related to the attribute names, that means, you can set attributes that don't belong to the element (e.g. `colspan` in a `<div>`) or attributes not specified in the HTML standard at all (e.g. `arbitrary`).
 
-Just have into account that all attributes will be transformed from _PascalCase_ to _Dash-Case_ and then lower-cased (e.g. `MyAttribute` will become `my-attribute`).
+Just have into account that all attributes will be lower-cased (e.g. `MyAttribute` will become `myattribute`).
 
 See [[Element Attributes]] for details.
 

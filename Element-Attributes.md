@@ -86,7 +86,7 @@ This would produce:
 
 Notice that attribute names are case-insensitive, so, id, ID, Id are treated the same, just like HttpEquiv or httpequiv or HTTPEquiv.
 
-> **Important Note:** The above convention might change depending on what solution we take for issue #8, the change will be in place by version 1.1 (in development at the writing of this page).
+> **Important Note:** The above convention might change depending on what solution we take for issue [#8](https://github.com/JeyDotC/JustCs/issues/8), the change will be in place by version 1.1 (in development at the writing of this page).
 
 ## The special attributes
 
@@ -124,7 +124,7 @@ This would produce:
 
 ### Aria
 
-This attribute is pretty similar to `DataSet`, it basically causes the same effect, but, instead of the `data-*` prefix, it adds an `aria-*` to the attribute name. Also, the name won't be dash-cased (This might change after fixing Issue #8).
+This attribute is pretty similar to `DataSet`, it basically causes the same effect, but, instead of the `data-*` prefix, it adds an `aria-*` to the attribute name. Also, the name won't be dash-cased (This might change after fixing Issue [#8](https://github.com/JeyDotC/JustCs/issues/8)).
 
 ```csharp
 record MyAttr : IElementAttributes {
@@ -169,5 +169,5 @@ The above would produce:
 <div id="some-div" class="classy" style="display: inline-block"></div>
 ```
 
-> **IMPORTANT NOTE:** Currently, JustCs allows repeated attributes, so, if you include, in the (\_) property, an attribute that has been already defined, it will get repeated. This might change depending on the results of issue #9.
+> **IMPORTANT NOTE:** Currently, JustCs allows repeated attributes, so, if you include, in the (\_) property, an attribute that has been already defined, it will get repeated. This might change depending on the results of issue [#9](https://github.com/JeyDotC/JustCs/issues/9).
 

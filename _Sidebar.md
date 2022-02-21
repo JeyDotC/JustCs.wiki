@@ -30,11 +30,10 @@
 ### [[The Text element and implicit conversions]]
 
 ### [[Element Attributes]]
-## The Attrs record
 
-### [[Data-\* attributes]]
-
-### [[Aria-\* attributes]]
+### [[The Attrs record]]
+* [[Data-\* attributes]]
+* [[Aria-\* attributes]]
 
 ### [[Extending Attrs with the low dash (\_) property]]
 ## Attribute helpers

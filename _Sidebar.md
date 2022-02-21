@@ -35,7 +35,7 @@
 ### [[The Attrs record]]
 * [[Data-\* attributes|The-Attrs-record#data--attributes]]
 * [[Aria-\* attributes|The-Attrs-record#aria--attributes]]
-* [[Extending Attrs with the low dash (\_) property|The-Attrs-record]]
+* [[Extending Attrs with the low dash (\_) property|The-Attrs-record##extending-attrs-with-the-low-dash-_-property]]
 
 ## Attribute helpers
 

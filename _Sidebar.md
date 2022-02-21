@@ -1,7 +1,8 @@
 ### [[Home]]
-
 **[[Design principles]]**
+
 ## Creating Components
+
 ### [[The structure of a component]]
 * [[Sending Attributes|The-structure-of-a-component#Sending-Attributes]]
 * [[Attributes for Elements|The-structure-of-a-component#Attributes-for-Elements]]
@@ -34,10 +35,12 @@
 ### [[The Attrs record]]
 * [[Data-\* attributes]]
 * [[Aria-\* attributes]]
+* [[Extending Attrs with the low dash (\_) property]]
 
-### [[Extending Attrs with the low dash (\_) property]]
 ## Attribute helpers
+
 ### [[Classes]]
 
 ### [[Styles]]
+
 ## Unit testing your components

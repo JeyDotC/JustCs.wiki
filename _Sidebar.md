@@ -39,7 +39,7 @@
 
 ## Attribute helpers
 
-### [[Classes]]
+### [[ClassNames]]
 
 ### [[Styles]]
 

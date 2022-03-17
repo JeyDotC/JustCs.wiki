@@ -40,7 +40,7 @@ Which would produce this:
 </my-custom-element>
 ```
 
-> **WARNING:** As of version 1.0.3, the Tag property is **not validated**, that means that you (or any components provider) could return any string, we'll fix that in future versions.
+> **WARNING:** Until version 1.0.3, the Tag property is **not validated**, that means that you (or any components provider) could return any string. This has been fixed in version 1.1.0
 
 ### Defining Childless Elements
 

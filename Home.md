@@ -13,7 +13,7 @@ You might want to consider this library if:
 ## Installation on ASP.NET core 5+
 
 ```shell
-dotnet add package JeyDotC.JustCs --version 1.0.3
+dotnet add package JeyDotC.JustCs --version 1.1.0
 dotnet add package JeyDotC.JustCs.Mvc --version 1.0.0
 ```
 

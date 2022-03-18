@@ -43,7 +43,7 @@ _<Div>(new Attrs
     foo = true,
     // This one won't render because it's false.
     bar = false,
-    // This will be camel-cased and lower cased.
+    // This will be dash-cased and lower cased.
     TextMuted = true
   }),
 });
@@ -94,7 +94,7 @@ _<Div>(new Attrs
     foo = true,
     // This one won't render because it's false.
     bar = false,
-    // This will be camel-cased and lower cased.
+    // This will be dash-cased and lower cased.
     TextMuted = true
   }),
 });
@@ -119,7 +119,7 @@ _<Div>(new Attrs
     ("foo", true),
     // This one won't render because it's false.
     ("bar", false),
-    // This will be camel-cased and lower cased.
+    // This will be rendered as-is.
     ("TextMuted", true)
   }),
 });

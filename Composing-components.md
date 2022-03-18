@@ -1,6 +1,6 @@
 Components are not only the primary way to create views, but also a way to encapsulate repetitive markup.
 
-For that reason, the (\_) method supports components too, just that it treats them slightly different, instead of just adding them to the tree, it will invoke its Render method and add the result to the tree.
+For that reason, the (\_) method supports components too, just that the renderer treats them slightly different, instead of just rendering them into HTML, it will invoke their Render method and then convert the result into HTML.
 
 Let's see an example, let's imagine we want to show a list of users displayed as cards:
 
@@ -25,7 +25,7 @@ public sealed class UserCard : ComponentElement<UserCardProps> {
 }
 ```
 
-In this example we're making lots of assumptions, like, we have stylings for card-\* css classes and there's some `User` entity with certain attributes, the important thing is that this is a component to display an individual user.
+> In this example we're making lots of assumptions, like, we have stylings for card-\* css classes and there's some `User` entity with certain attributes, the important thing is that this is a component to display an individual user.
 
 Now, in our view we want to display a List of users, so, all we need to do is to create a component that requires a list of users and displays them as `UserCards`.
 
@@ -97,7 +97,7 @@ For a list of three users, the output would be something similar to this:
 
 As you can see, we can use (\_) method to create components too, that's because HTML elements and Component elements extend the same class. Yet, as we said before, they're treated differently.
 
-During render, Component elements are not directly added to the tree. Instead, their Render method get invoked, in which case, the element they return is the one added to the tree.
+During render, Component elements are not directly converted into HTML. Instead, their Render method get invoked, in which case, the element they return is rendered as HTML.
  
 The render method will continue to call the Render method as long as the returned value still being a Component, this allows you to return deep components that return components.
 

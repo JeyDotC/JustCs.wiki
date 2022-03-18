@@ -40,7 +40,11 @@ Which would produce this:
 </my-custom-element>
 ```
 
-> **WARNING:** Until version 1.0.3, the Tag property is **not validated**, that means that you (or any components provider) could return any string. This has been fixed in version 1.1.0
+> **WARNING:** Until version 1.0.3, the Tag property is **not validated**, that means that you (or any components provider) could return any string. 
+>
+> This has been fixed in version 1.1.0, from this version onwards, invalid tags will cause an InvalidOperationException.
+> 
+> Valid tags are comprised of at least 1 letter, followed by any combination of letters, numbers and dashes (-). No spaces or special characters allowed.
 
 ### Defining Childless Elements
 
@@ -55,7 +59,7 @@ public sealed class ChildlessElement : Element
 }
 ```
 
-By overriding the `SelfClosed` property and returning **true**, we tell JustCs to never render any children of the element. Then, we can use the element:
+By overriding the `SelfClosed` property and returning **true**, we tell JustCs to never render any children of the element. Then, we can use the element like this:
 
 ```csharp
 _<ChildlessElement>(new Attrs { Id = "the-element" });

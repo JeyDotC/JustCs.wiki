@@ -123,7 +123,7 @@ The above example would produce something similar to this:
 
 The low dash (\_) property is thought as a way to extend Attrs capabilities without recurring to inherit from it. 
 
-The main use case scenario is when we need to render a property that is unknown to the Attrs record. This attribute follows the same rules as the DataSet property, just that nothing is prepended.
+The main use case scenario is when we need to render a property that is unknown to the Attrs record. This attribute follows the same rules as the Aria property, just that nothing is prepended.
 
 Example: 
 
@@ -142,6 +142,119 @@ _<Div>(
             // convert to string first with a predictable format.  
             currentDate = DateTime.Now,
             Danger = "\"Is in the air.\"",
+        } 
+    }
+);
+```
+
+The above example would produce something similar to this:
+
+```html
+<div username="John" 
+     userlastname="Snow"
+     alive
+     currentdate="2/21/2022 11:17:11 PM"
+     danger="&quot;Is in the air.&quot;">
+</div>
+```
+
+### Overriding attr name transform.
+
+When providing values the (\_) property, you might want to override the default behavior (just lowercase the name). To do so, we have two mechanisms:
+
+* The `Attr` annotation.
+* The `(value, NameTransform)` tuple.
+
+Let's see each one:
+
+#### The Attr annotation:
+
+To use the Attr annotation, you'll need to create a class and annotate the properties with the desired transform:
+
+```csharp
+record MyExtraAttributes {
+    
+    // Transform to dash-case
+    [Attr(NameTransform.DashCase)]
+    public string userName { get; init; } 
+    
+    [Attr(NameTransform.DashCase)]
+    public string UserLastName { get; init; } 
+
+    // Default behavior (lowercase)
+    public bool alive { get; init; } 
+    // Default behavior (lowercase)
+    public string Espouse { get; init; } 
+
+    // Transform to dash-case
+    [Attr(NameTransform.DashCase)]
+    public bool NightWatchMember { get; init; } 
+    
+    // Transform to dash-case
+    [Attr(NameTransform.DashCase)]
+    public DateTime currentDate { get; init; } 
+    
+    // Explicitly lowercase
+    [Attr(NameTransform.LowerCase)]
+    public string Danger { get; init; } 
+}
+
+_<Div>(
+    new Attrs 
+    { 
+        _ = new MyExtraAttributes
+        { 
+            userName = "John", 
+            UserLastName = "Snow", 
+            alive = true, 
+            Espouse = null, 
+            NightWatchMember = false,
+            // Don't do this with dates, this is just an example, 
+            // convert to string first with a predictable format.  
+            currentDate = DateTime.Now,
+            Danger = "\"Is in the air.\"",
+        } 
+    }
+);
+```
+
+The above example would produce something similar to this:
+
+```html
+<div user-name="John" 
+     user-last-name="Snow"
+     alive
+     current-date="2/21/2022 11:17:11 PM"
+     danger="&quot;Is in the air.&quot;">
+</div>
+```
+
+#### The `(value, NameTransform)` tuple.
+
+If you don't want to create a class just to use the `Attr` annotation, you can assign `(value, NameTransform)` tuples to the object values to specify the desired convention.
+
+Let's do the previous example, but providing an arbitrary object:
+
+```csharp
+_<Div>(
+    new Attrs 
+    { 
+        _ = new
+        { 
+            // Transform to dash-case
+            userName = ("John", NameTransform.DashCase), 
+            // Transform to dash-case
+            UserLastName = ("Snow", NameTransform.DashCase), 
+            // Default behavior (lowercase)
+            alive = true, 
+            // Default behavior (lowercase)
+            Espouse = null, 
+            // Transform to dash-case
+            NightWatchMember = (false, NameTransform.DashCase),
+            // Transform to dash-case  
+            currentDate = (DateTime.Now, NameTransform.DashCase),
+            // Explicitly lowercase
+            Danger = ("\"Is in the air.\"", NameTransform.LowerCase),
         } 
     }
 );

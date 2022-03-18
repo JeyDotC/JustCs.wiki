@@ -6,7 +6,7 @@ _<H1>("Some cool text");
 _<P>(new Attrs{ Class = "text-muted"}, "A text muted paragraph");
 ```
 
-As you can see, we're sending a string as a child for the element we're creating. And no, there's no such thing as a ~~"`_<TeElement>(params string[] children)`"~~. What happens here is that we convert the string values into `TextElement` instances with **implicit conversion**.
+As you can see, we're sending a string as a child for the element we're creating. And no, there's no such thing as a ~~"`_<TextElement>(params string[] children)`"~~. What happens here is that we convert the string values into `TextElement` instances with **implicit conversion**.
 
 ## The `TextElement`
 

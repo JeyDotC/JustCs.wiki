@@ -41,3 +41,6 @@ For now there are just three, we can add more if we see the need to:
 // Other values apply too:
 "myCoolString".Percent(); // "myCoolString%" <-- Not exactly useful, but allowed.
 ```
+
+## Related
+* [[Attribute Decorators]]

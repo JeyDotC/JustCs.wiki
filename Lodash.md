@@ -103,3 +103,6 @@ There are some overrides to cover certain scenarios, here's a list of them:
 * `_<ElementType>(props, ...chidren)`: [[Element with attributes and children|Lodash-Element-with-attributes-and-children]]: The general form, creates an element/component with attributes AND children.
 * `_<ElementType>(...chidren)`: [[Elements without attributes but with children|Lodash-Elements-without-attributes-but-with-children]]: Creates an element/component without attributes, but with children.
 * `_(...chidren)`: [[The Fragment element (aka: spread operator)|Lodash-The-Fragment-element]]: Creates a `Fragment`, an especial type of element of which only the children are rendered.
+
+## Related
+* [[Conditional rendering with (boolean, Element) tuples.|Conditional-rendering-with-tuples]]

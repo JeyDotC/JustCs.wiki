@@ -189,3 +189,6 @@ Also, since Children property is an IEnumerable, you can apply any Linq operatio
 Composing elements is basically as simple as composing regular HTML elements, your component can return other components, you can send components as children and you can render any children sent to you.
 
 Now, it's time to explore all the [[(\_) overrides|Lodash]].
+
+## Related
+* [[The low dash (\_) method (aka: element factory)|Lodash]]

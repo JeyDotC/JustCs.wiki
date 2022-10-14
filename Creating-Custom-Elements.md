@@ -76,3 +76,6 @@ Which would produce this:
 Custom elements, yet being simple to implement, are very limited in terms of how they will render, specially because you don't have control on what attributes or children (beyond deciding if to render them or not) to display. 
 
 Custom elements are **not an alternative to Components**, but a way to support future HTML tags and Web Components.
+
+## Related
+* [[The Text element and implicit conversions]]

@@ -14,3 +14,6 @@ _<Div>(new Attrs { Class="container" }); // <div class="container"></div>
 
 _<Img>(new Attrs { Src="somewhere.png" }); // <img src="somewhere.png" />
 ```
+
+## Related
+* [[Element with attributes and children|Lodash-Element-with-attributes-and-children]]: `_<ElementType>(props, ...chidren)`

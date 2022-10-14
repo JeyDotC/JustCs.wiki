@@ -33,3 +33,5 @@ _<Div>(
 
 The main different between this example and the previous one, is that, in the `(boolean, Element)` variant, the Element is created, all we do in that case is decide if we include it in the child list or not. But for the `(boolean, Func<Element>)` variant we don't call the delegate unless the boolean is true, which assures the Element won't be instantiated at all unless it will be actually rendered.
 
+## Related
+* [[The built-in elements]]

@@ -97,3 +97,6 @@ Except for **string**, all the above values are converted into strings by callin
 This is also the reason why there's no implementation for some other types like `DateTime`.
 
 > **Secret sauce:** The [[conditional rendering|Conditional-rendering-with-tuples]] via tuples of (boolean, Element) works through implicit conversion too. :shushing_face: 
+
+## Related
+* [[Element Attributes]]

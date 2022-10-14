@@ -172,3 +172,6 @@ Below there's a list of all elements supported by JustCs indicating if they acce
 | `Variable` | `<variable></variable>` | Yes :heavy_check_mark: |
 | `Video` | `<video></video>` | Yes :heavy_check_mark: |
 | `Wbr` | `<wbr></wbr>` | Yes :heavy_check_mark: |
+
+## Related
+* [[Creating Custom Elements]]

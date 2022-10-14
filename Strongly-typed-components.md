@@ -93,6 +93,8 @@ public IView Index() => new View<HelloWorld>();
 // BAD: InvalidOperationException!
 ```
 
-Now that we know the very basics of creating a component, let's jump into the fun part, composing them!
+Now that we know the very basics of creating a component, let's jump into the fun part, [[composing them|Composing components]]!
 
-[[Composing components]]
+## Related
+* [[Composing components]]
+* [[The low dash (\_) method (aka: element factory)|Lodash]]

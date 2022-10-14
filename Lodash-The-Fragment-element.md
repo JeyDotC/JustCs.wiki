@@ -253,3 +253,6 @@ Thanks to the fact that the three elements return fragments containing the actua
   </li>
 </ul>
 ```
+
+## Related
+* [[Conditional rendering with (boolean, Element) tuples.|Conditional-rendering-with-tuples]]

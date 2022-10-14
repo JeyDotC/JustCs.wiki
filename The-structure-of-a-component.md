@@ -171,3 +171,7 @@ In this case we're using the [[`Element _<TElement>(IElementAttributes? attribut
 > **Pro tip 1:** The standard HTML elements (discussed with more detail at [[The built-in elements]]) don't have any constraint on the attributes you send, so, you can send any object implementing `IElementAttributes` and all of its properties will be rendered as HTML attributes. The rules on how those properties get rendered are discussed in the [[Element Attributes]] page.
 
 > **Pro tip 2:** The `Attrs` is more like a helper to provide autocomplete for all commonly known HTML attributes. It has some goodies that are discussed in the [[The Attrs record]] page.
+
+## Related
+* [[Strongly typed components]]
+* [[Composing components]]

@@ -41,3 +41,5 @@ _<MyStronglyTypedComponent>(); // InvalidOperationException!
 
 The above example will compile, but at the moment of rendering, an `InvalidOperationException` will be thrown because we're not providing an adequate `MyComponentProps` instance.
 
+## Related
+* [[Element with attributes|Lodash-Element-with-attributes]]: `_<ElementType>(props)`

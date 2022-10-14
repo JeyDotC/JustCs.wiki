@@ -44,3 +44,6 @@ _<Div>(new Attrs { Class="row"}, // Attributes as the first parameter
 //   <div class="col"></div>
 // </div>
 ```
+
+## Related
+* [[Elements without attributes but with children|Lodash-Elements-without-attributes-but-with-children]]: `_<ElementType>(...chidren)`

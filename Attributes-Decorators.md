@@ -95,3 +95,32 @@ Then, we can register it:
 JustCsSettings.AttributeDecorators.Add(new GuidDecorator());
 ```
 
+Alternatively, you could also just directly implement and register it as a delegate:
+
+```csharp
+JustCsSettings.AttributeDecorators.Add((attributesContext) => {
+  var (attributes, _) = attributesContext;
+
+  if(attributes is null || attributes is not IRequireGuid) {
+    return attributes;
+  }
+
+  (attributes as IRequireGuid).Guid = Guid.NewGuid();
+
+  return attributes;
+});
+```
+
+With this we have a decorator that will check if the provided attributes are of a certain type and modify them in such case.
+
+Now, let's see a few built-in decorators:
+
+* [[Default Values]]
+* [[Service Provider (DI)|Service Provider]]
+
+## Related
+
+* [[Default Values]]
+* [[Service Provider (DI)|Service Provider]]
+* [[ASP.Net Full Setup]]
+* [[HttpContextAccessor Decorator]]

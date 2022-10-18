@@ -36,11 +36,11 @@ In the above example we're just creating a class that inherits from `ComponentEl
 
 The implementation of `Render` will receive an instance of `IElementAttributes`, which is just a marker interface, it can actually be **anything** implementing that interface or null, and it must return an `Element` instance.
 
-As you may have noticed, in order to return an element instance, we haven't instantiated it with `new`, we just used the low dash (\_) method. This one is a factory method meant to help in making the elements instantiation resemble HTML markup, among other things that we'll discuss in detail at [[The low dash (\_) method|The-low-dash-method]] page.
+As you may have noticed, in order to return an element instance, we haven't instantiated it with `new`, we just used the low dash (\_) method. This one is a factory method meant to help in making the elements instantiation resemble HTML markup, among other things that we'll discuss in detail at [[The low dash (\_) method|Lodash]] page.
 
 For now, all you need to know is that, the (\_) method allows to instantiate Elements (including ComponentElements) by just telling it the element type, the attributes (if any) and the children (if any).
 
-For our example we used this override of the method: [[`Element _<TElement>(params Element[] children)`|Lodash-Elements-without-attributes-but-with-children]].
+For our example we used this override of the method: [[Element \_\<TElement\>(params Element\[\] children)|Lodash-Elements-without-attributes-but-with-children]].
 
 So, this:
 

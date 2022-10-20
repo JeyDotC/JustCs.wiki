@@ -52,7 +52,7 @@
 
 ### [[Service Provider (DI)|Service Provider]]
 
-## [[ASP.Net MVC Integration In Depth]]
+## [[ASP.Net MVC Integration]]
 
 ### [[ASP.Net Full Setup]]
 

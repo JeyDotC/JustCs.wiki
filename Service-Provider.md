@@ -14,6 +14,8 @@ JustCsSettings.AttributeDecorators.Add(
 );
 ```
 
+> **Note for ASP.Net MVC:** This is automatically added by the `app.WithJustCs()` extension method when you follow [[these steps|ASP.Net Full Setup]].
+
 For ASP.Net MVC, you can use the application's provider available at the `Configure` method of your `Startup` class:
 
 ```csharp
@@ -72,4 +74,4 @@ If user doesn't provide an attributes instance, e.g `_<MyComponent>()`, this dec
 **Async Operations Are Not Yet Supported!** This is intentional, in fact, the entire JustCs library is written to not support async operations. The idea is to avoid this library to be misused by giving it the power of performing tasks that should be done by other parts of the system, also, this library will require some thread safety measures to be implemented before considering such feature.
 
 ## Related
-* [[ASP.Net MVC Integration]]
+* [[ASP.Net Full Setup]]

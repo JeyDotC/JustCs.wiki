@@ -10,6 +10,8 @@ JustCsSettings.AttributeDecorators.Add(
 );
 ```
 
+> **Note for ASP.Net MVC:** This is automatically added by the `app.WithJustCs()` extension method when you follow [[these steps|ASP.Net Full Setup]].
+
 ## Usage
 
 When defining your component, create a `DefaultAttributes` static property returning the default value of the component's attributes:

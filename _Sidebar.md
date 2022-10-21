@@ -46,15 +46,15 @@
 
 ## [[Attribute Decorators]]
 
-## Built-In Attributes Decorators
+### Built-In Attributes Decorators
+* [[Default Values]]
+* [[Service Provider (DI)|Service Provider]]
 
-### [[Default Values]]
-
-### [[Service Provider (DI)|Service Provider]]
-
-## [[ASP.Net MVC Integration]]
+## ASP.Net MVC Integration
 
 ### [[ASP.Net Full Setup]]
+
+### [[MvcView]]
 
 ### ASP.Net Decorators
 * [[HttpContextAccessor Decorator]]

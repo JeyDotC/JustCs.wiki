@@ -63,9 +63,88 @@ class MyComponent : ComponentElement<MyComponentAttributes> {
 }
 ```
 
-## Notes on the decorator's behavior
+### Making dependencies Required
 
-If the service is not available in the `IServiceProvider`, the injected object will be `null`.
+By default, if the service is not available in the `IServiceProvider`, the injected object will be `null`. To change this behavior and make the decorator throw if a service cannot be resolved, all you need to do is set the `Required` property of the `[Inject]` annotation to `true`.
+
+```csharp
+record MyComponentAttributes : IElementAttributes {
+    // If ISomeService cannot be resolved, an exception will be thrown.
+    [Inject(Required = true)]
+    public ISomeService SomeService {get; init; };
+}
+
+class MyComponent : ComponentElement<MyComponentAttributes> {
+    protected override Element Render(MyComponentAttributes attributes) {
+        var someValue = attributes.SomeService.GetSomeValue();
+
+        return _<Div>(
+          _<Strong>(someValue.Prop1),
+          ": ",
+          _<Span>(someValue.Prop2)
+        );
+    }
+     
+}
+```
+
+## Adding fallback resolvers
+
+There are some dependencies that might not be resolved as directly as just invoking the `IServiceProvider`'s `GetService()` method, e.g. you want to resolve to an object that is a property of another dependency, or you need to access another method provided by the `IServiceProvider` implementation.
+
+To cover those scenarios, you can add fallback resolvers, those are delegates that will be executed if the primary action (`IServiceProvider.GetService()`) renders no results.
+
+In order to add a resolver, all you have to do is call the `ServiceProviderAttributesDecorator.WithResolver()` method:
+
+```csharp
+JustCsSettings.AttributeDecorators.Add(
+    new ServiceProviderAttributesDecorator(serviceProvider)
+        .WithResolver((context) => /* Return resolved instance */)
+);
+```
+
+The resolve delegate has this signature:
+
+```csharp
+public delegate object? Resolve(ResolutionContext context);
+```
+
+That is, the delegate will receive the necessary info to attempt to resolve the dependency and should return the instance of the resolved value, or null if value could not be resolved.
+
+The `ResolutionContext` parameter has an instance of the current `IServiceProvider`, the Property Type and the `InjectAttribute` instance.
+
+Example implementations:
+
+```csharp
+JustCsSettings.AttributeDecorators.Add(
+    new ServiceProviderAttributesDecorator(serviceProvider)
+        .WithResolver((context) => {
+            if(context.PropertyType != typeof(SomeCoolService)) {
+                return null;
+            }
+
+            var accessor = context.ServiceProvider.GetService(
+                typeof(SomeCoolServiceAccessor)
+            ) as SomeCoolServiceAccessor;
+
+            return accessor?.GetActualSomeCoolService();
+        })
+        // You can add as many resolvers as needed.
+        .WithResolver((context) => {
+            if(context.PropertyType != typeof(SomeOtherService)) {
+                return null;
+            }
+
+            var specificProviderImplementation = context.ServiceProvider as SomeSpecificProviderImplementation;
+
+            return specificProviderImplementation?.SomeCoolProviderMethod();
+        })
+);
+```
+
+
+
+## Notes on the decorator's behavior
 
 Any previously existing property value will be just replaced by what this decorator resolves.
 

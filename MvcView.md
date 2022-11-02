@@ -14,4 +14,4 @@ public IActionResult SomeAction()
 ```
 
 ## Related
-* [[HttpContextAccessor Decorator]]
+* [[AntiForgeryToken]]

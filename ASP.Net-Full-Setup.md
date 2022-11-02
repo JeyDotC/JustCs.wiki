@@ -1,7 +1,7 @@
 The [JeyDotC.JustCs.Mvc](https://www.nuget.org/packages/JeyDotC.JustCs.Mvc) package has some ASP.MVC specific additions to JustCs which makes using it within the framework way easier:
 
 * [[Setup Method Extensions|ASP.Net Full Setup]]: These allow to integrate JustCs with ASP.Net MVC and adds a few [[Attribute Decorators]].
-* [[HttpContextAccessor Decorator]]: This one allows to inject the `HttpContext` object into an attribute's property.
+* **A extended version of Service Provider Decorator**: This one has a [[fallback resolver|Service Provider#Adding-fallback-resolvers]] that allows to inject the `HttpContext` object into an attribute's property.
 * [[The AntiForgeryToken Component|AntiForgeryToken]]: This is a component that displays an anti-forgery token hidden input, just as the `@Html.AntiForgeryToken()` helper would do.
 * [[The MvcView class|MvcView]]: Which allows to return your views as IActionResult instances.
 
@@ -22,7 +22,7 @@ public class Startup
         // Add your services to the DI container...
 
         // Call these two extension methods
-        // to enable the HttpContextAccessor decorator
+        // to allow accessing the HttpContext object
         // and the AntiForgeryToken component.
         services.AddControllersWithViews();
         services.AddHttpContextAccessor();
@@ -59,7 +59,7 @@ The above line configures the necessary services for ASP's anti-forgery system b
 services.AddHttpContextAccessor();
 ```
 
-The above line provides a means to access the `HttpContext` instance from other places than the controllers, this is needed by the [[HttpContextAccessor Decorator]] and the [[AntiForgeryToken]] component to work.
+The above line provides a means to access the `HttpContext` instance from other places than the controllers, this is needed by the extended Service Provider decorator and the [[AntiForgeryToken]] component to work.
 
 ```csharp
 app.UseJustCs();
@@ -68,10 +68,8 @@ app.UseJustCs();
 The above line will register all the attributes decorators available:
 
 * [[Default Values]]
-* [[Service Provider (DI)|Service Provider]]
-* [[HttpContextAccessor|HttpContextAccessor Decorator]]
+* [[Extended Service Provider (DI)|Service Provider]] with access to the HttpContext.
 
 ## Related
 * [[MvcView]]
-* [[HttpContextAccessor Decorator]]
 * [[AntiForgeryToken]]

@@ -123,4 +123,3 @@ Now, let's see a few built-in decorators:
 * [[Default Values]]
 * [[Service Provider (DI)|Service Provider]]
 * [[ASP.Net Full Setup]]
-* [[HttpContextAccessor Decorator]]

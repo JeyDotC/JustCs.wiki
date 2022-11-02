@@ -56,9 +56,6 @@
 
 ### [[MvcView]]
 
-### ASP.Net Decorators
-* [[HttpContextAccessor Decorator]]
-
 ### ASP.Net Components
 * [[AntiForgeryToken]]
 

@@ -111,7 +111,11 @@ public delegate object? Resolve(ResolutionContext context);
 
 That is, the delegate will receive the necessary info to attempt to resolve the dependency and should return the instance of the resolved value, or null if value could not be resolved.
 
-The `ResolutionContext` parameter has an instance of the current `IServiceProvider`, the Property Type and the `InjectAttribute` instance.
+The `ResolutionContext` parameter has the following info:
+* The `IServiceProvider` instance.
+* The attribute property info.
+* The `InjectAttribute` instance.
+* The component type information.
 
 Example implementations:
 
@@ -119,7 +123,7 @@ Example implementations:
 JustCsSettings.AttributeDecorators.Add(
     new ServiceProviderAttributesDecorator(serviceProvider)
         .WithResolver((context) => {
-            if(context.PropertyType != typeof(SomeCoolService)) {
+            if(context.Property.PropertyType != typeof(SomeCoolService)) {
                 return null;
             }
 
@@ -131,7 +135,7 @@ JustCsSettings.AttributeDecorators.Add(
         })
         // You can add as many resolvers as needed.
         .WithResolver((context) => {
-            if(context.PropertyType != typeof(SomeOtherService)) {
+            if(context.Property.PropertyType != typeof(SomeOtherService)) {
                 return null;
             }
 

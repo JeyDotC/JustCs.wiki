@@ -146,8 +146,6 @@ JustCsSettings.AttributeDecorators.Add(
 );
 ```
 
-
-
 ## Notes on the decorator's behavior
 
 Any previously existing property value will be just replaced by what this decorator resolves.
